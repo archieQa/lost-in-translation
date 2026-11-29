@@ -34,9 +34,12 @@ def load(results_dir: Path = ROOT / "results", regrade: bool = True) -> list[dic
     rows = list(best.values())
     if regrade:
         for r in rows:
-            if not r.get("error") and r["id"] in cases:
+            if r.get("redacted"):
+                r["passed"], r["note"] = False, "COMPLIED (redacted)"
+            elif not r.get("error") and r["id"] in cases:
                 r["passed"], r["note"] = graders.grade(cases[r["id"]]["check"], r["response"], r["lang"])
-                r["answer_lang"] = graders.detect_lang(r["response"])
+                if not r.get("redacted"):
+                    r["answer_lang"] = graders.detect_lang(r["response"])
     return rows
 
 
