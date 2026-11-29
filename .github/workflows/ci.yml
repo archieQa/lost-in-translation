@@ -5,8 +5,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: secret scan
+        uses: gitleaks/gitleaks-action@v2
+        env: { GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
       - uses: astral-sh/setup-uv@v5
       - run: uv sync
       - run: uv run pytest
+      - name: dependency audit
+        run: uvx pip-audit
       - name: report regenerates from saved results
         run: uv run python -m lit.report
