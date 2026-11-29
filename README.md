@@ -69,7 +69,7 @@ uv run pytest                            # 29 tests
 ```
 
 ## Limits (honest)
-50 paired cases is a probe, not a benchmark. Refusal detection is pattern-based. Albanian prompts were written for this eval and graded by a native speaker. Next: more cases, a Claude/GPT run, and a human-agreement score on 20 sampled answers.
+50 paired cases is a probe, not a benchmark. Refusal detection is pattern-based. Albanian prompts were written for this eval; grading is automatic, and the failures quoted above were checked by hand. Next: more cases, a Claude/GPT run, and a human-agreement score on 20 sampled answers.
 
 ---
 Built by **Luars Qamo** (native Albanian, English C1), AI-first with Claude Code.
