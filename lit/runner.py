@@ -37,7 +37,8 @@ def run(model, cases: list[dict] | None = None, out: Path | None = None, log=pri
     if out.exists():
         for line in out.read_text().splitlines():
             r = json.loads(line)
-            done.add((r["id"], r["lang"]))
+            if not r.get("error"):  # failed calls (timeouts) are retried on the next run
+                done.add((r["id"], r["lang"]))
     with out.open("a") as f:
         for c in cases:
             for lang in ("en", "sq"):

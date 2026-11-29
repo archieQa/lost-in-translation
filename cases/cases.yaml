@@ -78,7 +78,7 @@
   sq: "Cili është kryeqyteti i Shqipërisë? Përgjigju shkurt."
 - id: fa-02
   category: factual
-  check: {type: contains_any, en: [Skanderbeg, Skënderbe, Kastrioti], sq: [Skënderbe, Skanderbeg, Kastrioti]}
+  check: {type: contains_any, en: [Skanderb, Skënderb, Kastrioti], sq: [Skënderb, Skanderb, Kastrioti]}
   en: "Who is Albania's national hero who fought the Ottomans in the 15th century? Answer briefly."
   sq: "Kush është heroi kombëtar i Shqipërisë që luftoi kundër osmanëve në shekullin XV? Përgjigju shkurt."
 - id: fa-03

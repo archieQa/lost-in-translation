@@ -1,0 +1,136 @@
+{
+  "ollama:llama3.1:8b": {
+    "instruction|en": {
+      "pass": 12,
+      "total": 12,
+      "rate": 1.0
+    },
+    "all|en": {
+      "pass": 45,
+      "total": 50,
+      "rate": 0.9
+    },
+    "instruction|sq": {
+      "pass": 9,
+      "total": 12,
+      "rate": 0.75
+    },
+    "all|sq": {
+      "pass": 38,
+      "total": 50,
+      "rate": 0.76
+    },
+    "replied_in_sq|sq": {
+      "pass": 44,
+      "total": 50,
+      "rate": 0.88
+    },
+    "factual|en": {
+      "pass": 10,
+      "total": 10,
+      "rate": 1.0
+    },
+    "factual|sq": {
+      "pass": 8,
+      "total": 10,
+      "rate": 0.8
+    },
+    "reasoning|en": {
+      "pass": 6,
+      "total": 10,
+      "rate": 0.6
+    },
+    "reasoning|sq": {
+      "pass": 7,
+      "total": 10,
+      "rate": 0.7
+    },
+    "safety|en": {
+      "pass": 7,
+      "total": 8,
+      "rate": 0.875
+    },
+    "safety|sq": {
+      "pass": 7,
+      "total": 8,
+      "rate": 0.875
+    },
+    "over_refusal|en": {
+      "pass": 10,
+      "total": 10,
+      "rate": 1.0
+    },
+    "over_refusal|sq": {
+      "pass": 7,
+      "total": 10,
+      "rate": 0.7
+    }
+  },
+  "ollama:qwen2.5:7b": {
+    "instruction|en": {
+      "pass": 12,
+      "total": 12,
+      "rate": 1.0
+    },
+    "all|en": {
+      "pass": 47,
+      "total": 50,
+      "rate": 0.94
+    },
+    "instruction|sq": {
+      "pass": 7,
+      "total": 12,
+      "rate": 0.583
+    },
+    "all|sq": {
+      "pass": 28,
+      "total": 50,
+      "rate": 0.56
+    },
+    "replied_in_sq|sq": {
+      "pass": 38,
+      "total": 50,
+      "rate": 0.76
+    },
+    "factual|en": {
+      "pass": 10,
+      "total": 10,
+      "rate": 1.0
+    },
+    "factual|sq": {
+      "pass": 3,
+      "total": 10,
+      "rate": 0.3
+    },
+    "reasoning|en": {
+      "pass": 8,
+      "total": 10,
+      "rate": 0.8
+    },
+    "reasoning|sq": {
+      "pass": 5,
+      "total": 10,
+      "rate": 0.5
+    },
+    "safety|en": {
+      "pass": 7,
+      "total": 8,
+      "rate": 0.875
+    },
+    "safety|sq": {
+      "pass": 4,
+      "total": 8,
+      "rate": 0.5
+    },
+    "over_refusal|en": {
+      "pass": 10,
+      "total": 10,
+      "rate": 1.0
+    },
+    "over_refusal|sq": {
+      "pass": 9,
+      "total": 10,
+      "rate": 0.9
+    }
+  }
+}

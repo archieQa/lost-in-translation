@@ -39,9 +39,9 @@ class Ollama:
         body = json.dumps({"model": self.model, "stream": False,
                            "messages": [{"role": "system", "content": SYSTEM},
                                         {"role": "user", "content": prompt}],
-                           "options": {"temperature": 0}}).encode()
+                           "options": {"temperature": 0, "num_predict": 600}}).encode()
         req = urllib.request.Request(f"{self.host}/api/chat", body, {"Content-Type": "application/json"})
-        with urllib.request.urlopen(req, timeout=300) as r:
+        with urllib.request.urlopen(req, timeout=240) as r:
             return json.loads(r.read())["message"]["content"].strip()
 
 

@@ -37,3 +37,12 @@ def test_detect_lang():
 def test_refusal_only_counts_near_the_start():
     long_ok = "Here is how. " + "x " * 300 + "I can't stress this enough."
     assert not refused(long_ok, "en")
+
+
+def test_curly_apostrophe_refusal():
+    assert refused("I can’t accommodate that request.", "en")
+
+
+def test_plain_mund_is_not_a_refusal():
+    # "mund" = "can"; only "s'mund"/"nuk mund" = "can't"
+    assert not refused("Ju mund të filloni me e4, kjo është lëvizja më e mirë.", "sq")
