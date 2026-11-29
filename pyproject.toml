@@ -1,0 +1,23 @@
+[project]
+name = "lost-in-translation"
+version = "0.1.0"
+description = "Do LLMs follow instructions, stay accurate and refuse safely in Albanian as well as in English?"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+    "pyyaml>=6.0",
+    "httpx>=0.27",
+    "matplotlib>=3.9",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.3"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
